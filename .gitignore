@@ -1,0 +1,25 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+build/
+
+# STM32CubeIDE workspace/IDE metadata (keep .project/.cproject, ignore these)
+.metadata/
+*.launch
+
+# Object/binary files (in case anything builds outside Debug/)
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+*.swp
+*~
